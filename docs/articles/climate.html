@@ -59,7 +59,7 @@
 <li class="nav-item"><form class="form-inline" role="search">
  <input class="form-control" type="search" name="search-input" id="search-input" autocomplete="off" aria-label="Search site" placeholder="Search for" data-search-index="../search.json">
 </form></li>
-<li class="nav-item"><a class="external-link nav-link" href="https://github.com/biopsichas/SWATprepR/" aria-label="GitHub"><span class="fa fab fa-github fa-lg"></span></a></li>
+<li class="nav-item"><a class="external-link nav-link" href="https://github.com/swativerse/SWATprepR/" aria-label="GitHub"><span class="fa fab fa-github fa-lg"></span></a></li>
       </ul>
 </div>
 
@@ -75,7 +75,7 @@
       <img src="../logo.png" class="logo" alt=""><h1>Climate projections</h1>
             
       
-      <small class="dont-index">Source: <a href="https://github.com/biopsichas/SWATprepR/blob/HEAD/vignettes/climate.Rmd" class="external-link"><code>vignettes/climate.Rmd</code></a></small>
+      <small class="dont-index">Source: <a href="https://github.com/swativerse/SWATprepR/blob/HEAD/vignettes/climate.Rmd" class="external-link"><code>vignettes/climate.Rmd</code></a></small>
       <div class="d-none name"><code>climate.Rmd</code></div>
     </div>
 
@@ -139,7 +139,7 @@ used by this package. This function only needs a path to your basin
 shape file and a path to folder with <em>.nc</em> files. Following lines
 provides an example how to use it.</p>
 <div class="sourceCode" id="cb1"><pre class="downlit sourceCode r">
-<code class="sourceCode R"><span><span class="kw"><a href="https://rdrr.io/r/base/library.html" class="external-link">library</a></span><span class="op">(</span><span class="va"><a href="https://github.com/biopsichas/SWATprepR" class="external-link">SWATprepR</a></span><span class="op">)</span></span>
+<code class="sourceCode R"><span><span class="kw"><a href="https://rdrr.io/r/base/library.html" class="external-link">library</a></span><span class="op">(</span><span class="va"><a href="https://github.com/swativerse/SWATprepR" class="external-link">SWATprepR</a></span><span class="op">)</span></span>
 <span><span class="va">basin_path</span> <span class="op">&lt;-</span> <span class="st">"GIS/basin.shp"</span></span>
 <span><span class="va">cordex_path</span> <span class="op">&lt;-</span> <span class="st">"climate/CORDEX-BC"</span></span>
 <span><span class="va">climate_lst</span> <span class="op">&lt;-</span> <span class="fu"><a href="../reference/load_netcdf_weather.html">load_netcdf_weather</a></span><span class="op">(</span><span class="va">cordex_path</span>, <span class="va">basin_path</span><span class="op">)</span></span></code></pre></div>
@@ -227,8 +227,8 @@ comparison is only for same time period data.</p>
 <p><img src="figs/fig_wng.png" width="100%" height="100%" style="display: block; margin: auto;"></p>
 <p>Other functions from <a href="../articles/weather.html">Weather data
 section</a> are also applicable. This allows to update SWAT+
-<em>.sqlite</em> <a href="https://biopsichas.github.io/SWATprepR/articles/weather.html#wgn-input-function" class="external-link">database</a>
-with climate data, prepare <a href="https://biopsichas.github.io/SWATprepR/articles/weather.html#wgn-input-function" class="external-link">weather
+<em>.sqlite</em> <a href="https://swativerse.github.io/SWATprepR/articles/weather.html#wgn-input-function" class="external-link">database</a>
+with climate data, prepare <a href="https://swativerse.github.io/SWATprepR/articles/weather.html#wgn-input-function" class="external-link">weather
 generator</a> parameters, etc.</p>
 </div>
 <div class="section level2">

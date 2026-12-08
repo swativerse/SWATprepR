@@ -10,8 +10,8 @@ Author: c(person("Svajunas", "Plunge",
 Maintainer: Svajunas Plunge <svajunas.plunge@gmail.com>
 Description: Tool to help with SWAT+ model users with input data preparation. 
 License: MIT + file LICENSE
-URL: https://github.com/biopsichas/SWATprepR
-BugReports: https://github.com/biopsichas/SWATprepR/issues
+URL: https://github.com/swativerse/SWATprepR
+BugReports: https://github.com/swativerse/SWATprepR/issues
 Depends:
     R (>= 4.2.0)
 Imports:
