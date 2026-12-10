@@ -1,3 +1,7 @@
+# SWATprepR 1.0.14
+
+- Bug fix in `get_soil_parameters()` WP calculation to ensure correct handling of soil water potential values.
+
 # SWATprepR 1.0.13
 
 -  Bug fix in `prepare_ps()` to better handle constant file preparation. 

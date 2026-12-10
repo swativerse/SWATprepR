@@ -3,7 +3,7 @@ Introduction to SWATprepR
 
 # SWATprepR
 
-[![](https://img.shields.io/badge/devel%20version-1.0.13-gold.svg)](https://github.com/swativerse/SWATprepR)
+[![](https://img.shields.io/badge/devel%20version-1.0.14-gold.svg)](https://github.com/swativerse/SWATprepR)
 [![](https://img.shields.io/github/last-commit/swativerse/SWATprepR.svg)](https://github.com/swativerse/SWATprepR/commits/green)
 [![](https://img.shields.io/badge/lifecycle-stable-brightgreen.svg)](https://lifecycle.r-lib.org/articles/stages.html#stable)
 [![Project Status: Active - The project has reached a stable, usable
@@ -51,10 +51,9 @@ You can install the development version of `SWATprepR` from
 [GitHub](https://github.com/swativerse/SWATprepR). Please be aware that
 to run the `get_usersoil_table()` function, the `euptf2`
 [package](https://github.com/tkdweber/euptf2) has to be installed. More
-information about this package can be found in the article by Szabó,
-Weynants, and Weber (2020). Other functions might require specific
-packages as well. Please check the documentation of the functions for
-more information.
+information about this package can be found in the article by Szabó et
+al. (2020). Other functions might require specific packages as well.
+Please check the documentation of the functions for more information.
 
 ``` r
 # If the package 'remotes' is not installed run first:
@@ -98,16 +97,15 @@ R, allowing you to apply all the functions as described.
 
 ## References
 
-<div id="refs" class="references csl-bib-body hanging-indent"
-entry-spacing="0">
+<div id="refs" class="references csl-bib-body hanging-indent">
 
 <div id="ref-optain2022" class="csl-entry">
 
-Christoph, Schürz, Čerkasova Natalja, Farkas Csilla, Nemes Attila,
-Plunge Svajunas, Strauch Michael, Szabó Brigitta, and Piniewski Mikołaj.
-2022. “<span class="nocase">SWAT+ modeling protocol for the assessment
-of water and nutrient retention measures in small agricultural
-catchments</span>.” Zenodo. <https://doi.org/10.5281/zenodo.7463395>.
+Christoph, Schürz, Čerkasova Natalja, Farkas Csilla, et al. 2022.
+*<span class="nocase">SWAT+ modeling protocol for the assessment of
+water and nutrient retention measures in small agricultural
+catchments</span>*. Version 1. Zenodo.
+<https://doi.org/10.5281/zenodo.7463395>.
 
 </div>
 
