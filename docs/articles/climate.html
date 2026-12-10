@@ -25,7 +25,7 @@
 
     <a class="navbar-brand me-2" href="../index.html">SWATprepR</a>
 
-    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="">1.0.13</small>
+    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="">1.0.14</small>
 
 
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar" aria-controls="navbar" aria-expanded="false" aria-label="Toggle navigation">
@@ -139,7 +139,7 @@ used by this package. This function only needs a path to your basin
 shape file and a path to folder with <em>.nc</em> files. Following lines
 provides an example how to use it.</p>
 <div class="sourceCode" id="cb1"><pre class="downlit sourceCode r">
-<code class="sourceCode R"><span><span class="kw"><a href="https://rdrr.io/r/base/library.html" class="external-link">library</a></span><span class="op">(</span><span class="va"><a href="https://github.com/swativerse/SWATprepR" class="external-link">SWATprepR</a></span><span class="op">)</span></span>
+<code class="sourceCode R"><span><span class="kw"><a href="https://rdrr.io/r/base/library.html" class="external-link">library</a></span><span class="op">(</span><span class="va"><a href="https://github.com/biopsichas/SWATprepR" class="external-link">SWATprepR</a></span><span class="op">)</span></span>
 <span><span class="va">basin_path</span> <span class="op">&lt;-</span> <span class="st">"GIS/basin.shp"</span></span>
 <span><span class="va">cordex_path</span> <span class="op">&lt;-</span> <span class="st">"climate/CORDEX-BC"</span></span>
 <span><span class="va">climate_lst</span> <span class="op">&lt;-</span> <span class="fu"><a href="../reference/load_netcdf_weather.html">load_netcdf_weather</a></span><span class="op">(</span><span class="va">cordex_path</span>, <span class="va">basin_path</span><span class="op">)</span></span></code></pre></div>
